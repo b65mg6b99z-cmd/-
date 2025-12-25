@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>مدرسة ديوان المعرفة</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        .exam-table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 20px;
+        }
+        .exam-table th, .exam-table td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: center;
+        }
+        .exam-table th {
+            background-color: #eee;
+        }
+        .footer {
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <h1>مدرسة ديوان المعرفة</h1>
+    <p>مرحبًا بكم في الموقع الإلكتروني لمدرسة <strong>ديوان المعرفة</strong>! 🎓</p>
+
+    <h2>📅 جدول اختبارات الدور الأول 1447هـ</h2>
+    <table class="exam-table">
+        <tr>
+            <th>اليوم</th>
+            <th>التاريخ</th>
+            <th>المادة</th>
+        </tr>
+        <tr>
+            <td>السبت</td>
+            <td>10/5/1447</td>
+            <td>اللغة العربية</td>
+        </tr>
+        <tr>
+            <td>الأحد</td>
+            <td>11/5/1447</td>
+            <td>الرياضيات</td>
+        </tr>
+        <tr>
+            <td>الإثنين</td>
+            <td>12/5/1447</td>
+            <td>العلوم</td>
+        </tr>
+    </table>
+
+    <h2>📌 نصائح للطلاب</h2>
+    <ul>
+        <li>المذاكرة اليومية بانتظام.</li>
+        <li>النوم مبكرًا قبل يوم الاختبار.</li>
+        <li>تناول فطور صحي يوم الاختبار.</li>
+    </ul>
+
+    <h2>👨‍👩‍👧 رسالة لأولياء الأمور</h2>
+    <p>
+        ندعو أولياء الأمور لدعم أبنائهم بالبِناء الإيجابي والتشجيع خلال فترة الاختبارات، لأن الدعم الأسري عامل مهم في نجاح الطالب.
+    </p>
+
+    <div class="footer">
+        <p>إعداد وتصميم الموقع: الأستاذ/ عبدالله حسين جبران ال عباس</p>
+        <p>مدرسة ديوان المعرفة © 2025</p>
+    </div>
+</body>
+</html>
